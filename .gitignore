@@ -5,6 +5,9 @@ node_modules/
 
 # Expo
 .expo/
+.expo-shared/
+android/
+ios/
 dist/
 web-build/
 expo-env.d.ts
@@ -30,7 +33,11 @@ yarn-error.*
 *.pem
 
 # local env files
+.env
+.env.*
 .env*.local
 
 # typescript
 *.tsbuildinfo
+
+
